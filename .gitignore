@@ -1,30 +1,122 @@
-### IntelliJ IDEA ###
+
+############################################
+# JAVA BUILD OUTPUT
+############################################
+
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-.kotlin
-
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
 bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
 
-### NetBeans ###
+############################################
+# INTELLIJ IDEA
+############################################
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+############################################
+# ECLIPSE
+############################################
+
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+############################################
+# NETBEANS
+############################################
+
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
 
-### VS Code ###
+############################################
+# VS CODE
+############################################
+
 .vscode/
 
-### Mac OS ###
+############################################
+# APPLICATION LOGS
+############################################
+
+*.log
+logs/
+log/
+
+############################################
+# ENVIRONMENT VARIABLES & SECRETS
+############################################
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+secrets/
+credentials/
+
+############################################
+# LOCAL CONFIGURATION
+############################################
+
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+application-secret.properties
+application-secret.yml
+
+############################################
+# DATABASE LOCAL FILES
+############################################
+
+*.db
+*.sqlite
+*.sqlite3
+
+############################################
+# OPERATING SYSTEM FILES
+############################################
+
 .DS_Store
+Thumbs.db
+desktop.ini
+
+############################################
+# TEMPORARY FILES
+############################################
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+############################################
+# TEST & COVERAGE OUTPUT
+############################################
+
+coverage/
+jacoco/
+*.exec
